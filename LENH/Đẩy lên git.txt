@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Ban dau gia pha online"
+git branch -M main
+git remote add origin https://github.com/vcbpht2019pt/gia-pha-online.git
+git push -u origin main
